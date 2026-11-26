@@ -117,7 +117,20 @@ Not-found example (`/api/courses/9999`):
   "message": "Course with id 9999 was not found"
 }
 ```
+### 4.4 Invalid Course ID Test
 
+Method: GET
+
+URL: /api/courses/9999
+
+Expected Response: 404 Not Found
+
+Example Response:
+
+{
+  "message": "Course with id 9999 was not found",
+  "status": "error"
+}
 ---
 
 ## 5. Installation
